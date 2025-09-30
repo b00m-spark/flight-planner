@@ -1,1 +1,1 @@
-This is a school project written in C++ that stores flights information into a binary tree, and given the departure and destination airports, plans out the most preferrable flight itinerary using the A+ algorithm
+A C++ project that stores flight information in a binary tree and computes the most efficient flight itinerary between two airports using Dijkstra’s shortest path algorithm.
